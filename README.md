@@ -24,6 +24,14 @@ You don't need any code or a terminal. In short:
 5. Open `https://YOUR-PROJECT.vercel.app/api/setup?token=YOUR_VERIFY_TOKEN` once to connect your account.
 6. Comment your keyword from a second account to test it.
 
+**Prefer to have Claude do it?** Open [Claude Code](https://claude.com/claude-code) and paste:
+
+```
+Clone https://github.com/seanhyo/ig-reply-bot into a new folder, then follow .claude/commands/setup-bot.md inside it to set up my Instagram Reply Bot.
+```
+
+If you're already in this folder, just type `/setup-bot`.
+
 ## Settings (Vercel → Settings → Environment Variables)
 
 | Name | Required | What it is |

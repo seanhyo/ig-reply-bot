@@ -19,7 +19,7 @@ You don't need any code or a terminal. In short:
 
 1. Switch your Instagram to a Creator account.
 2. Create a Meta app ("Manage messaging & content on Instagram" → API setup with Unified login), generate an access token and copy the App secret.
-3. Click **Deploy to Vercel** in the guide and fill in the five settings below.
+3. Click **Use this template → Create a new repository** on this page. Then in Vercel, go to **Add New… → Project**, import your new repo, add the five settings below and click **Deploy**.
 4. In Meta, set the webhook callback to `https://YOUR-PROJECT.vercel.app/api/webhook` and subscribe to `comments`, `messages` and `messaging_postbacks`.
 5. Open `https://YOUR-PROJECT.vercel.app/api/setup?token=YOUR_VERIFY_TOKEN` once to connect your account.
 6. Comment your keyword from a second account to test it.

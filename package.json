@@ -1,0 +1,22 @@
+{
+  "name": "ig-reply-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free ManyChat-style Instagram bot: comment keyword -> DM -> follow check -> send guide",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch scripts/dev-server.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "whoami": "tsx scripts/whoami.ts",
+    "subscribe": "tsx scripts/subscribe.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
